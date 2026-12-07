@@ -97,13 +97,13 @@ section[id]{scroll-margin-top:64px}
 .section{position:relative;padding:clamp(4.5rem,9vw,7.5rem) clamp(1.25rem,5vw,3rem)}
 .kicker{
   display:inline-flex;align-items:center;gap:.9rem;
-  font-size:.66rem;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-muted);
+  font-size:.76rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-light);
 }
 .kicker::before{content:"";width:30px;height:1px;background:currentColor;opacity:.7}
 .kicker.center::after{content:"";width:30px;height:1px;background:currentColor;opacity:.7}
 .h2{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08;letter-spacing:-.005em;margin-top:1rem;color:var(--ivory);
+  font-size:clamp(1.7rem,3.3vw,2.45rem);line-height:1.12;letter-spacing:-.005em;margin-top:1rem;color:var(--ivory);
 }
 .h2 em{font-style:italic;font-weight:300;color:var(--gold-light)}
 .lead{font-size:clamp(.98rem,1.5vw,1.05rem);color:var(--txt-soft);max-width:58ch}
@@ -183,10 +183,10 @@ section[id]{scroll-margin-top:64px}
 .is-stuck .brand .logo-img{width:42px;height:42px}
 .brand:hover .logo-img{transform:rotate(-8deg) scale(1.04)}
 
-.nav{display:none;gap:clamp(1.6rem,2.8vw,2.8rem);justify-self:center}
+.nav{display:none;gap:clamp(1.5rem,2.5vw,2.6rem);justify-self:center}
 .nav a{
   position:relative;padding:.45rem 0;
-  font-size:.7rem;font-weight:400;letter-spacing:.17em;text-transform:uppercase;color:rgba(250,248,245,.8);transition:color .4s;
+  font-size:.8rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:rgba(250,248,245,.86);transition:color .4s;
 }
 .nav a::after{
   content:"";position:absolute;left:0;right:0;bottom:.05rem;height:1px;
@@ -210,7 +210,6 @@ section[id]{scroll-margin-top:64px}
 .btn-book:hover,.dd.open .btn-book{border-color:var(--gold-light);background:rgba(212,175,55,.1)}
 .btn-book .chev{width:14px;height:14px;transition:transform .5s var(--ease)}
 .dd.open .btn-book .chev{transform:rotate(90deg)}
-.btn-book .full,.btn-book .stuck-t{display:none}
 .btn-dots{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(229,199,107,.35);color:var(--gold-light);transition:background .4s,border-color .4s}
 .btn-dots:hover,.dd.open .btn-dots{background:rgba(212,175,55,.1);border-color:var(--gold-light)}
 
@@ -314,7 +313,7 @@ section[id]{scroll-margin-top:64px}
     linear-gradient(180deg,var(--tone-a) 0%,var(--tone-b) 18%,var(--tone-b2) 50%,var(--tone-b) 84%,var(--tone-mid) 100%);
 }
 .about-grid{display:grid;gap:2.6rem;align-items:center}
-.about-text .h2{font-size:clamp(1.9rem,3.6vw,2.6rem)}
+.about-text .h2{font-size:clamp(1.7rem,3.1vw,2.3rem)}
 .about-text p{font-size:1.02rem;color:var(--txt-soft);margin-top:1.3rem;max-width:52ch}
 .about-text p strong{font-weight:500;color:var(--txt)}
 
@@ -369,13 +368,12 @@ section[id]{scroll-margin-top:64px}
 .strip-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1240px;margin:1.2rem auto 0}
 .strip-nav .link-fine{text-align:center}
 .arrow-btn{
-  flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
-  border:1px solid rgba(229,199,107,.38);color:var(--gold-light);background:rgba(9,36,30,.3);
-  transition:background .4s,border-color .4s,transform .5s var(--ease);
+  flex:none;width:32px;height:32px;display:grid;place-items:center;color:var(--gold-light);opacity:.8;
+  transition:opacity .4s,transform .5s var(--ease);
 }
-.arrow-btn:hover{background:rgba(212,175,55,.12);border-color:var(--gold-light)}
-.arrow-btn .icon{width:15px;height:15px;stroke-width:1.1}
-.arrow-btn.prev:hover{transform:translateX(-2px)}.arrow-btn.next:hover{transform:translateX(2px)}
+.arrow-btn:hover{opacity:1}
+.arrow-btn .icon{width:20px;height:20px;stroke-width:1}
+.arrow-btn.prev:hover{transform:translateX(-3px)}.arrow-btn.next:hover{transform:translateX(3px)}
 
 /* =========================================================
    TRATTAMENTI
@@ -432,8 +430,7 @@ section[id]{scroll-margin-top:64px}
 .cat-panel[hidden]{display:none}
 .cat-panel{display:grid;gap:1.6rem}
 .cat-left{align-self:start}
-.cat-left .eyebrow{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-muted)}
-.cat-left h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.08;margin-top:.7rem;color:var(--ivory)}
+.cat-left h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.55rem,2.7vw,2.05rem);line-height:1.12;margin-top:0;color:var(--ivory)}
 .cat-left h3 em{font-style:italic;color:var(--gold-light)}
 .cat-left p{font-size:.96rem;color:var(--txt-soft);margin-top:1rem;max-width:44ch}
 .cat-left .meta{display:flex;align-items:center;gap:.8rem;margin-top:1.5rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light)}
@@ -501,7 +498,8 @@ section[id]{scroll-margin-top:64px}
 .rv-arrow:hover{background:rgba(212,175,55,.12);border-color:var(--gold-light)}
 .rv-arrow.prev{left:0}.rv-arrow.next{right:0}
 .rv-arrow .icon{width:15px;height:15px;stroke-width:1.1}
-.reviews-foot{text-align:center;margin-top:2.4rem}
+.reviews-foot{text-align:center;margin-top:2.2rem}
+.reviews-foot .link-fine{font-size:.66rem}
 
 /* =========================================================
    PRENOTA
@@ -542,7 +540,7 @@ section[id]{scroll-margin-top:64px}
 }
 .composer::after{content:"";position:absolute;inset:7px;border-radius:18px;border:1px solid rgba(229,199,107,.14);pointer-events:none}
 .composer-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1.5rem;padding-bottom:1rem;margin-bottom:1.1rem;border-bottom:1px solid var(--line)}
-.composer h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.4rem,2.2vw,1.7rem);line-height:1.15;color:var(--ivory)}
+.composer h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.3rem,2vw,1.55rem);line-height:1.15;color:var(--ivory)}
 .composer h3 em{font-style:italic;color:var(--gold-bright)}
 .composer h3 .num{font-size:.8em;font-weight:400}
 .send-hint{font-size:.84rem;color:var(--txt-soft);max-width:58ch}
@@ -665,9 +663,11 @@ section[id]{scroll-margin-top:64px}
 .f-links a:hover::after,.f-contact a:hover::after{transform:scaleX(1);transform-origin:left}
 .f-contact{display:grid;gap:.6rem;justify-items:center}
 .f-contact .addr{margin-top:.4rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--txt)}
-.f-cols{display:grid;gap:2.4rem}
+.f-cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .f-contact .num{white-space:nowrap}
-@media (min-width:560px) and (max-width:899px){.f-cols{grid-template-columns:1fr 1fr;gap:1.6rem}}
+.f-contact small{display:block;font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-muted);margin-bottom:.1rem}
+.f-contact a::after{bottom:-3px}
+
 .f-bottom{max-width:1240px;margin:2.6rem auto 0;padding-top:1.4rem;border-top:1px solid rgba(212,175,55,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.72rem;color:var(--txt-faint)}
 
 /* =========================================================
@@ -680,7 +680,9 @@ section[id]{scroll-margin-top:64px}
   .brand .logo-img{width:42px;height:42px}
   .section{padding:3.8rem 1.15rem}
   .section-head{margin-bottom:2rem}
-  .h2{font-size:clamp(1.85rem,8.4vw,2.3rem)}
+  .h2{font-size:clamp(1.55rem,7vw,1.9rem)}
+  .kicker{font-size:.7rem}
+  .cat-left h3{font-size:1.55rem}
   .lead{font-size:.95rem}
 
   /* Hero */
@@ -719,14 +721,19 @@ section[id]{scroll-margin-top:64px}
   .t-cta{margin-top:.6rem;padding:.45rem 0}
 
   /* Recensioni: frecce sotto il carosello, al centro */
-  .rv-wrap{padding:0 0 3.6rem}
-  .rv-wrap .mq{-webkit-mask-image:none;mask-image:none}
-  .rv-wrap .mq-track{padding-left:1rem}
-  .review{width:min(82vw,330px);padding:1.6rem 1.4rem 1.4rem}
-  .review blockquote{font-size:1.1rem}
-  .rv-arrow{top:auto;bottom:0;transform:none;width:40px;height:40px}
-  .rv-arrow.prev{left:calc(50% - 52px)}.rv-arrow.next{right:calc(50% - 52px)}
-  .reviews-foot{margin-top:1.8rem;padding:0 1.15rem}
+  .rv-wrap{padding:0 0 2.8rem}
+  .rv-wrap .mq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+  .rv-wrap .mq-track{gap:.8rem;padding:.6rem 0 1rem}
+  .review{width:min(80vw,310px);padding:1.4rem 1.3rem 1.2rem;border-radius:18px}
+  .review .q{font-size:3rem;height:1.1rem}
+  .stars{margin:.5rem 0 .7rem}
+  .review blockquote{font-size:1.06rem;line-height:1.42}
+  .review footer{margin-top:1.1rem;padding-top:.8rem}
+  .rv-arrow{top:auto;bottom:0;transform:none;width:32px;height:32px;border:0;background:none}
+  .rv-arrow .icon{width:20px;height:20px;stroke-width:1}
+  .rv-arrow.prev{left:calc(50% - 44px)}.rv-arrow.next{right:calc(50% - 44px)}
+  .reviews-foot{margin-top:1.2rem;padding:0 1.15rem}
+  .reviews-foot .link-fine{font-size:.6rem;letter-spacing:.16em}
 
   /* Prenota */
   .channels{gap:.75rem}
@@ -760,7 +767,12 @@ section[id]{scroll-margin-top:64px}
   .follow{padding-bottom:2.2rem}
   .footer{padding:1.2rem 1.15rem 1.6rem}
   .f-grid{padding-top:2.2rem}
-  .f-grid{gap:2.2rem}
+  .f-grid{gap:2rem}
+  .f-links{gap:.7rem}
+  .f-links a,.f-contact a,.f-contact span.row{font-size:.84rem}
+  .f-contact{gap:.75rem}
+  .f-contact .addr{font-size:.82rem;line-height:1.45}
+  .f-title{margin-bottom:.9rem}
   .f-logo{width:150px}
   .f-bottom{flex-direction:column;align-items:center;text-align:center;gap:.5rem;margin-top:2rem}
 }
@@ -771,8 +783,7 @@ section[id]{scroll-margin-top:64px}
   .btn:active{transform:scale(.98)}
 }
 @media (max-width:479px){ .btn{white-space:normal;text-align:center;max-width:100%;letter-spacing:.15em;padding-inline:1.3rem;line-height:1.45} }
-@media (max-width:419px){ .btn-book{padding:.62rem .75rem .62rem .9rem;letter-spacing:.1em;font-size:.6rem} .btn-book .full{display:inline} .btn-book .short{display:none} .is-stuck .btn-book .full{display:none} .is-stuck .btn-book .stuck-t{display:inline} }
-@media (min-width:420px){ .btn-book .full{display:inline} .btn-book .short{display:none} .is-stuck .btn-book .full{display:none} .is-stuck .btn-book .stuck-t{display:inline} }
+@media (max-width:419px){ .btn-book{padding:.62rem .75rem .62rem .9rem;letter-spacing:.1em;font-size:.6rem} }
 @media (min-width:640px){
   .btn-row{flex-direction:row;justify-content:center}
   .hero-ctas .btn{width:auto}
@@ -854,7 +865,7 @@ section[id]{scroll-margin-top:64px}
     <div class="header-actions">
       <div class="dd book-dd">
         <button class="btn-book" type="button" aria-haspopup="true" aria-expanded="false" data-dd-toggle>
-          <span class="full">Richiedi Appuntamento</span><span class="stuck-t">Prenota come preferisci</span><span class="short">Prenota Ora</span>
+          <span class="full">Richiedi Appuntamento</span>
           <svg class="icon chev"><use href="#i-chev"/></svg>
         </button>
         <div class="dropdown" role="menu">
@@ -927,7 +938,7 @@ section[id]{scroll-margin-top:64px}
         </a>
       </div>
       <a class="link-fine" href="https://www.instagram.com/beautymoonbari" target="_blank" rel="noopener">
-        <svg class="icon"><use href="#i-ig"/></svg>Scrivici su Instagram<svg class="icon arrow"><use href="#i-arrow"/></svg>
+        <svg class="icon"><use href="#i-ig"/></svg>Scrivici su Instagram
       </a>
     </div>
   </div>
@@ -983,7 +994,7 @@ section[id]{scroll-margin-top:64px}
   <div class="strip-nav" data-reveal>
     <button class="arrow-btn prev" type="button" id="stripPrev" aria-label="Foto precedente"><svg class="icon"><use href="#i-chev-l"/></svg></button>
     <a class="link-fine" href="https://www.instagram.com/beautymoonbari" target="_blank" rel="noopener">
-      <svg class="icon"><use href="#i-ig"/></svg>Tutti i lavori su @beautymoonbari<svg class="icon arrow"><use href="#i-arrow"/></svg>
+      <svg class="icon"><use href="#i-ig"/></svg>Tutti i lavori su @beautymoonbari
     </a>
     <button class="arrow-btn next" type="button" id="stripNext" aria-label="Foto successiva"><svg class="icon"><use href="#i-chev"/></svg></button>
   </div>
@@ -999,7 +1010,6 @@ section[id]{scroll-margin-top:64px}
     <div class="section-head" data-reveal>
       <span class="kicker center">I Trattamenti</span>
       <h2 class="h2">Rituali di bellezza <em>su misura</em></h2>
-      <div class="partners"><span>Tecnologie Biotec Italia</span><span>Cosmeceutici Renlive</span></div>
     </div>
 
     <div class="catbar-wrap" data-reveal>
@@ -1017,62 +1027,58 @@ section[id]{scroll-margin-top:64px}
       <!-- CATEGORIA 1 -->
       <div class="cat-panel" id="cat-1" role="tabpanel" aria-labelledby="tab-1" data-cat="Estetica Avanzata &amp; Tecnologie">
         <div class="cat-left">
-          <span class="eyebrow">Biotec Italia &amp; Renlive</span>
           <h3>Estetica Avanzata <em>&amp; Tecnologie</em></h3>
-          <p>Le tecnologie Biotec Italia e i cosmeceutici Renlive al servizio di percorsi mirati per viso e corpo. Ogni trattamento parte da un'analisi personalizzata, per risultati visibili in totale sicurezza e comfort.</p>
+          <p>Tecnologie avanzate al servizio di percorsi mirati per viso e corpo, studiati sulle tue esigenze.</p>
         </div>
         <ul class="t-list">
-          <li class="t-row" data-name="Percorso Epilazione Laser"><div><h4>Percorso Epilazione Laser</h4><p>Analisi personalizzata del fototipo per risultati visibili fin dalle prime sedute in totale sicurezza e comfort.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Modelling Roller"><div><h4>Modelling Roller</h4><p>Azione meccanica e manualità mirata per stimolare il microcircolo, favorire il drenaggio e ridefinire i tessuti rendendo la pelle compatta e tonica.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Pressoterapia &amp; Bendaggi Drenanti"><div><h4>Pressoterapia &amp; Bendaggi Drenanti</h4><p>Trattamento rigenerante contro gonfiore e ritenzione idrica per stimolare la circolazione e donare immediata leggerezza alle gambe.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Radiofrequenza Viso &amp; Corpo"><div><h4>Radiofrequenza Viso &amp; Corpo</h4><p>Tecnologia avanzata per stimolare la produzione naturale di collagene, tonificare e distendere i tessuti.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Vacuum Terapia &amp; Thermo Slim"><div><h4>Vacuum Terapia &amp; Thermo Slim</h4><p>Trattamenti rimodellanti mirati per contrastare gli inestetismi della cellulite e ridefinire la silhouette.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
+          <li class="t-row" data-name="Percorso Epilazione Laser"><div><h4>Percorso Epilazione Laser</h4><p>Risultati visibili fin dalle prime sedute, in totale sicurezza e comfort.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Modelling Roller"><div><h4>Modelling Roller</h4><p>Manualità mirata per stimolare il microcircolo, favorire il drenaggio e ridefinire i tessuti rendendo la pelle compatta e tonica.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Pressoterapia &amp; Bendaggi Drenanti"><div><h4>Pressoterapia &amp; Bendaggi Drenanti</h4><p>Trattamento rigenerante contro gonfiore e ritenzione idrica per stimolare la circolazione e donare immediata leggerezza alle gambe.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Radiofrequenza Viso &amp; Corpo"><div><h4>Radiofrequenza Viso &amp; Corpo</h4><p>Tecnologia avanzata per stimolare la produzione naturale di collagene, tonificare e distendere i tessuti.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Vacuum Terapia &amp; Thermo Slim"><div><h4>Vacuum Terapia &amp; Thermo Slim</h4><p>Trattamenti rimodellanti mirati per contrastare gli inestetismi della cellulite e ridefinire la silhouette.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
         </ul>
       </div>
 
       <!-- CATEGORIA 2 -->
       <div class="cat-panel" id="cat-2" role="tabpanel" aria-labelledby="tab-2" data-cat="Viso &amp; Cosmeceutica" hidden>
         <div class="cat-left">
-          <span class="eyebrow">Linea Renlive</span>
           <h3>Viso <em>&amp; Cosmeceutica</em></h3>
-          <p>I cosmeceutici Renlive per protocolli viso personalizzati, per lei e per lui: rinnovamento cutaneo, luminosità e trattamenti anti-age studiati sulle esigenze specifiche della tua pelle.</p>
+          <p>Protocolli viso personalizzati, per lei e per lui: rinnovamento cutaneo, luminosità e trattamenti anti-age studiati sulle esigenze specifiche della tua pelle.</p>
         </div>
         <ul class="t-list">
-          <li class="t-row" data-name="Trattamento Skin Care Plus &amp; Percorsi Viso (Donna e Uomo)"><div><h4>Trattamento Skin Care Plus &amp; Percorsi Viso <small>(Donna e Uomo)</small></h4><p>Protocolli personalizzati studiati sulle esigenze specifiche della pelle.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Microdermoabrasione Alphapeel (Renlive)"><div><h4>Microdermoabrasione Alphapeel <small>(Renlive)</small></h4><p>Trattamento rinnovatore per eliminare le impurità, levigare la grana e restituire luminosità immediata.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Esfoliazione &amp; Rinnovamento Cutaneo"><div><h4>Esfoliazione &amp; Rinnovamento Cutaneo</h4><p>Rimuove le cellule morte preparando la pelle a ricevere i principi attivi cosmeceutici.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Trattamenti Anti-Age &amp; Botolifting Booster"><div><h4>Trattamenti Anti-Age &amp; Botolifting Booster</h4><p>Formule cosmeceutiche mirate per distendere i segni d'espressione, idratare e rimpolpare.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
+          <li class="t-row" data-name="Trattamento Skin Care Plus &amp; Percorsi Viso (Donna e Uomo)"><div><h4>Trattamento Skin Care Plus &amp; Percorsi Viso <small>(Donna e Uomo)</small></h4><p>Protocolli personalizzati studiati sulle esigenze specifiche della pelle.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Microdermoabrasione Alphapeel (Renlive)"><div><h4>Microdermoabrasione Alphapeel <small>(Renlive)</small></h4><p>Trattamento rinnovatore per eliminare le impurità, levigare la grana e restituire luminosità immediata.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Esfoliazione &amp; Rinnovamento Cutaneo"><div><h4>Esfoliazione &amp; Rinnovamento Cutaneo</h4><p>Rimuove le cellule morte preparando la pelle a ricevere i principi attivi cosmeceutici.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Trattamenti Anti-Age &amp; Botolifting Booster"><div><h4>Trattamenti Anti-Age &amp; Botolifting Booster</h4><p>Formule cosmeceutiche mirate per distendere i segni d'espressione, idratare e rimpolpare.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
         </ul>
       </div>
 
       <!-- CATEGORIA 3 -->
       <div class="cat-panel" id="cat-3" role="tabpanel" aria-labelledby="tab-3" data-cat="Massaggi &amp; Rituali Signature" hidden>
         <div class="cat-left">
-          <span class="eyebrow">Relax e riequilibrio</span>
           <h3>Massaggi <em>&amp; Rituali Signature</em></h3>
-          <p>Manualità profonde e rituali avvolgenti per sciogliere le tensioni e ritrovare il riequilibrio psico-fisico, fino al rituale signature Luna Calma.</p>
+          <p>Manualità profonde e rituali avvolgenti per sciogliere le tensioni e ritrovare il riequilibrio psico-fisico.</p>
         </div>
         <ul class="t-list">
-          <li class="t-row" data-name="Rituale Luna Calma (120 minuti)"><div><h4>Rituale Luna Calma <span class="tag">Signature</span></h4><p>Il trattamento signature Beauty Moon: <span class="num">120</span> minuti di puro relax con olio caldo e lavanda su corpo, viso e cranio per sciogliere ogni tensione.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Massaggio Total Body Drenante &amp; Emolinfatico"><div><h4>Massaggio Total Body Drenante &amp; Emolinfatico</h4><p>Manualità profonde per favorire il drenaggio dei liquidi e ritrovare leggerezza.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Massaggio di Coppia"><div><h4>Massaggio di Coppia</h4><p>Un'esperienza di benessere condivisa in un'atmosfera riservata e avvolgente.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Massaggio Rilassante Classico, Schiena, Ayurvedico, Cinese &amp; Maderoterapia"><div><h4>Massaggio Rilassante Classico, Schiena, Ayurvedico, Cinese &amp; Maderoterapia</h4><p>Tecniche manuali mirate per il riequilibrio psico-fisico e muscolare.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
+          <li class="t-row" data-name="Rituale Luna Calma (120 minuti)"><div><h4>Rituale Luna Calma <span class="tag">Signature</span></h4><p>Il trattamento signature Beauty Moon: <span class="num">120</span> minuti di puro relax con olio caldo e lavanda su corpo, viso e cranio per sciogliere ogni tensione.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Massaggio Total Body Drenante &amp; Emolinfatico"><div><h4>Massaggio Total Body Drenante &amp; Emolinfatico</h4><p>Manualità profonde per favorire il drenaggio dei liquidi e ritrovare leggerezza.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Massaggio di Coppia"><div><h4>Massaggio di Coppia</h4><p>Un'esperienza di benessere condivisa in un'atmosfera riservata e avvolgente.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Massaggio Rilassante Classico, Schiena, Ayurvedico, Cinese &amp; Maderoterapia"><div><h4>Massaggio Rilassante Classico, Schiena, Ayurvedico, Cinese &amp; Maderoterapia</h4><p>Tecniche manuali mirate per il riequilibrio psico-fisico e muscolare.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
         </ul>
       </div>
 
       <!-- CATEGORIA 4 -->
       <div class="cat-panel" id="cat-4" role="tabpanel" aria-labelledby="tab-4" data-cat="Estetica di Base, Mani &amp; Sguardo" hidden>
         <div class="cat-left">
-          <span class="eyebrow">Cura quotidiana</span>
           <h3>Estetica di Base, <em>Mani &amp; Sguardo</em></h3>
-          <p>La cura dei dettagli che fanno la differenza ogni giorno: mani, piedi, sguardo e make-up, con attenzione meticolosa e design personalizzati.</p>
+          <p>Mani, piedi, sguardo e make-up, con attenzione meticolosa e design personalizzati.</p>
         </div>
         <ul class="t-list">
-          <li class="t-row" data-name="Manicure, Semipermanente, Copertura in Gel &amp; Nail Art"><div><h4>Manicure, Semipermanente, Copertura in Gel &amp; Nail Art</h4><p>Cura meticolosa delle mani e design personalizzati.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Spa Pedicure"><div><h4>Spa Pedicure</h4><p>Benessere completo e cura estetica per i piedi.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Laminazione Sopracciglia, Henné Sopracciglia &amp; Extension Ciglia"><div><h4>Laminazione Sopracciglia, Henné Sopracciglia &amp; Extension Ciglia</h4><p>Trattamenti mirati per valorizzare e definire lo sguardo.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Make-up &amp; Trucco Cerimonia"><div><h4>Make-up &amp; Trucco Cerimonia</h4><p>Trucco professionale personalizzato per ogni occasione.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
-          <li class="t-row" data-name="Epilazione Tradizionale"><div><h4>Epilazione Tradizionale</h4><p>Ceretta delicata total body o zone mirate.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento<svg class="icon arrow"><use href="#i-arrow"/></svg></a></div></li>
+          <li class="t-row" data-name="Manicure, Semipermanente, Copertura in Gel &amp; Nail Art"><div><h4>Manicure, Semipermanente, Copertura in Gel &amp; Nail Art</h4><p>Cura meticolosa delle mani e design personalizzati.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Spa Pedicure"><div><h4>Spa Pedicure</h4><p>Benessere completo e cura estetica per i piedi.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Laminazione Sopracciglia, Henné Sopracciglia &amp; Extension Ciglia"><div><h4>Laminazione Sopracciglia, Henné Sopracciglia &amp; Extension Ciglia</h4><p>Trattamenti mirati per valorizzare e definire lo sguardo.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Make-up &amp; Trucco Cerimonia"><div><h4>Make-up &amp; Trucco Cerimonia</h4><p>Trucco professionale personalizzato per ogni occasione.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
+          <li class="t-row" data-name="Epilazione Tradizionale"><div><h4>Epilazione Tradizionale</h4><p>Ceretta delicata total body o zone mirate.</p><a class="t-cta" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>Richiedi appuntamento</a></div></li>
         </ul>
       </div>
     </div>
@@ -1111,7 +1117,7 @@ section[id]{scroll-margin-top:64px}
   </div>
 
   <div class="reviews-foot" data-reveal>
-    <a class="btn btn-line" href="https://maps.app.goo.gl/TqE9nFh31j2AnWgv5?g_st=iw" target="_blank" rel="noopener">
+    <a class="link-fine" href="https://maps.app.goo.gl/TqE9nFh31j2AnWgv5?g_st=iw" target="_blank" rel="noopener">
       <svg class="icon"><use href="#i-google"/></svg>Leggi tutte le recensioni su Google
     </a>
   </div>
@@ -1198,7 +1204,7 @@ section[id]{scroll-margin-top:64px}
         <div class="info-block">
           <h3><svg class="icon"><use href="#i-pin"/></svg>Indirizzo</h3>
           <p class="address">Via Mauro Amoruso Manzari <span class="num">86 A</span>, Bari</p>
-          <a class="link-fine" href="https://maps.app.goo.gl/TqE9nFh31j2AnWgv5?g_st=iw" target="_blank" rel="noopener">Apri in Google Maps<svg class="icon arrow"><use href="#i-arrow"/></svg></a>
+          <a class="link-fine" href="https://maps.app.goo.gl/TqE9nFh31j2AnWgv5?g_st=iw" target="_blank" rel="noopener">Apri in Google Maps</a>
         </div>
         <div class="map">
           <iframe title="Mappa – Beauty Moon, Via Mauro Amoruso Manzari 86 A, Bari"
@@ -1237,12 +1243,10 @@ section[id]{scroll-margin-top:64px}
       <a class="social" data-tilt data-reveal href="https://www.instagram.com/beautymoonbari" target="_blank" rel="noopener">
         <i><svg class="icon"><use href="#i-ig"/></svg></i>
         <span class="s-body"><small>Instagram</small><b>@beautymoonbari</b></span>
-        <svg class="icon go"><use href="#i-arrow"/></svg>
       </a>
       <a class="social" data-tilt data-reveal style="--d:.12s" href="https://www.facebook.com/beautymoonbari/" target="_blank" rel="noopener">
         <i><svg class="icon"><use href="#i-fb"/></svg></i>
         <span class="s-body"><small>Facebook</small><b>Beauty Moon</b></span>
-        <svg class="icon go"><use href="#i-arrow"/></svg>
       </a>
     </div>
   </div>
@@ -1282,10 +1286,10 @@ section[id]{scroll-margin-top:64px}
       <div class="f-contatti">
         <div class="f-title">Contatti</div>
         <div class="f-contact">
-          <a href="https://wa.me/393282855132" target="_blank" rel="noopener">WhatsApp · <span class="num">328 28 55 132</span></a>
-          <a href="tel:+390807964863">Telefono · <span class="num">080 79 64 863</span></a>
-          <a href="https://www.instagram.com/beautymoonbari" target="_blank" rel="noopener">Instagram · @beautymoonbari</a>
-          <span class="row">Mar – Sab · <span class="num">08:30 – 20:00</span></span>
+          <a href="https://wa.me/393282855132" target="_blank" rel="noopener"><small>WhatsApp</small><span class="num">328 28 55 132</span></a>
+          <a href="tel:+390807964863"><small>Telefono</small><span class="num">080 79 64 863</span></a>
+          <a href="https://www.instagram.com/beautymoonbari" target="_blank" rel="noopener"><small>Instagram</small>@beautymoonbari</a>
+          <span class="row"><small>Mar – Sab</small><span class="num">08:30 – 20:00</span></span>
           <a class="addr" href="https://maps.app.goo.gl/TqE9nFh31j2AnWgv5?g_st=iw" target="_blank" rel="noopener">Via Mauro Amoruso Manzari <span class="num">86 A</span>, Bari</a>
         </div>
       </div>
