@@ -654,7 +654,10 @@ section[id]{scroll-margin-top:64px}
 .f-logo .logo-disc .logo-img{position:absolute;inset:0;background-size:100% 100%}
 .f-logo .logo-ring{inset:-11px}
 .f-logo:hover .logo-sheen::after,.f-logo .logo-3d.shine .logo-sheen::after{animation:sheen 2.4s var(--ease-soft)}
-.f-logo-col p{font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--txt-soft);line-height:1.4;margin-top:1.6rem}
+/* payoff identico alla Hero: prima riga avorio, seconda riga oro in corsivo */
+.f-payoff{font-family:var(--serif);font-weight:300;font-size:clamp(1.2rem,2vw,1.4rem);line-height:1.25;letter-spacing:.005em;color:var(--ivory);margin-top:1.6rem}
+.f-payoff .l1,.f-payoff .l2{display:block}
+.f-payoff .l2{font-style:italic;color:var(--gold-light)}
 .f-title{font-size:.62rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:1.1rem}
 .f-links{list-style:none;display:grid;gap:.6rem;justify-items:center}
 .f-links a,.f-contact a,.f-contact span.row{position:relative;font-size:.92rem;color:var(--txt-soft);transition:color .4s}
@@ -804,6 +807,46 @@ section[id]{scroll-margin-top:64px}
   .f-esplora{order:-1}
 }
 @media (min-width:1150px){ .nav{display:flex} .menu-dd{display:none} }
+
+/* =========================================================
+   TRATTAMENTI · versione smartphone a tendine (accordion)
+   Su desktop/tablet le tendine non esistono: wrapper "trasparenti" (display:contents)
+   ========================================================= */
+.acc-head{display:none}
+.acc-body,.acc-inner{display:contents}
+@media (max-width:759px){
+  .treatments .catbar-wrap{display:none}
+  .cat-panels{margin-top:0;display:grid;gap:.7rem}
+  .cat-panel,.cat-panel[hidden]{
+    display:block;border-radius:18px;overflow:hidden;
+    background:linear-gradient(180deg,rgba(250,248,245,.035),rgba(250,248,245,.01)),rgba(9,38,31,.62);
+    border:1px solid rgba(212,175,55,.26);
+    box-shadow:0 16px 34px -26px rgba(0,0,0,.8);
+    transition:border-color .45s,box-shadow .45s;
+  }
+  .cat-panel.open{border-color:rgba(229,199,107,.55);box-shadow:0 22px 40px -26px rgba(0,0,0,.85),0 0 26px -16px rgba(212,175,55,.4)}
+  .acc-head{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;text-align:left;
+    padding:1.05rem 1.15rem 1.05rem 1.25rem;min-height:62px;
+    font-family:var(--serif);font-size:1.24rem;font-weight:500;line-height:1.2;color:var(--ivory);
+    transition:color .4s;
+  }
+  .acc-head .icon{width:18px;height:18px;stroke-width:1.1;color:var(--gold-light);transition:transform .55s var(--ease)}
+  .cat-panel.open .acc-head{color:var(--gold-bright)}
+  .cat-panel.open .acc-head .icon{transform:rotate(90deg)}
+  .acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+  .cat-panel.open .acc-body{grid-template-rows:1fr}
+  .acc-inner{display:block;min-height:0;overflow:hidden;opacity:0;transition:opacity .45s var(--ease)}
+  .cat-panel.open .acc-inner{opacity:1;transition-delay:.08s}
+  .acc-inner > .cat-left{position:static;text-align:left;padding:0 1.25rem;margin:0;border-top:1px solid var(--line)}
+  .acc-inner > .cat-left h3{display:none}
+  .acc-inner > .cat-left p{margin:.9rem 0 .2rem;font-size:.9rem;max-width:none}
+  .acc-inner > .t-list{margin:0 1.25rem .6rem;border-top:0}
+  .acc-inner .t-row{padding:1rem 0;border-bottom:1px solid var(--line)}
+  .acc-inner .t-row:last-child{border-bottom:0}
+  .acc-inner .t-row:hover{background:none}
+  .cat-panel.anim .cat-left{animation:none}
+}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   [data-reveal],.phrases li{opacity:1;transform:none}
@@ -1270,7 +1313,7 @@ section[id]{scroll-margin-top:64px}
           </div>
         </div>
       </div>
-      <p>The evolution of beauty…<br>…choose to love your self</p>
+      <p class="f-payoff"><span class="l1">The evolution of beauty…</span><span class="l2">…choose to love your self</span></p>
     </div>
     <div class="f-cols">
       <div class="f-esplora">
@@ -1527,6 +1570,39 @@ section[id]{scroll-margin-top:64px}
       if (e.key === "ArrowLeft") activate((i - 1 + cats.length) % cats.length, true);
     });
   });
+
+  /* ---------- Trattamenti su smartphone: tendine (accordion) ---------- */
+  const accMQ = matchMedia("(max-width:759px)");
+  panels.forEach((p, i) => {
+    const head = document.createElement("button");
+    head.type = "button"; head.className = "acc-head";
+    head.id = "acc-head-" + (i + 1);
+    head.setAttribute("aria-expanded", "false"); head.setAttribute("aria-controls", "acc-body-" + (i + 1));
+    head.innerHTML = `<span>${cats[i].textContent.trim()}</span><svg class="icon" aria-hidden="true"><use href="#i-chev"/></svg>`;
+    const body = document.createElement("div"); body.className = "acc-body"; body.id = "acc-body-" + (i + 1);
+    const inner = document.createElement("div"); inner.className = "acc-inner";
+    inner.append(...[...p.children]); body.append(inner); p.append(head, body);
+    head.addEventListener("click", () => toggleAcc(i));
+  });
+  function toggleAcc(i){
+    const p = panels[i], willOpen = !p.classList.contains("open");
+    panels.forEach((q, k) => {
+      const on = k === i && willOpen;
+      q.classList.toggle("open", on);
+      $(".acc-head", q).setAttribute("aria-expanded", String(on));
+    });
+    if (willOpen){
+      $$(".t-row", p).forEach((r, n) => r.style.setProperty("--i", n));
+      p.classList.remove("anim"); void p.offsetWidth; p.classList.add("anim");
+      // dopo la chiusura delle altre tendine, riporta la categoria aperta in vista
+      setTimeout(() => {
+        const top = $(".acc-head", p).getBoundingClientRect().top, off = header.offsetHeight + 12;
+        if (top < off || top > innerHeight * .6) scrollTo({top: scrollY + top - off, behavior: reduced ? "auto" : "smooth"});
+      }, 560);
+    }
+  }
+  // tornando su desktop/tablet le schede riprendono il comportamento a tab
+  accMQ.addEventListener("change", e => { if (!e.matches){ panels.forEach(q => q.classList.remove("open")); activate(activeIdx); } });
   $$(".t-row").forEach(r => { $(".t-cta", r).href = waLink(`Ciao Beauty Moon! Vorrei richiedere informazioni o prenotare un appuntamento per: ${r.dataset.name}.`); });
 
   /* ---------- Preparatore messaggio WhatsApp ---------- */
